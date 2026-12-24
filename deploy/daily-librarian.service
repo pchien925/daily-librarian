@@ -1,0 +1,14 @@
+# Replace "azureuser" with the user that owns the checkout (three places).
+[Unit]
+Description=Sync changed help center articles to Gemini
+Wants=network-online.target docker.service
+After=network-online.target docker.service
+
+[Service]
+Type=oneshot
+User=azureuser
+WorkingDirectory=/home/azureuser/daily-librarian
+Environment=TRIGGER=schedule
+ExecStart=/bin/bash /home/azureuser/daily-librarian/run-daily.sh
+# Longer than the 60 minute limit in run-daily.sh, so the logs still get published.
+TimeoutStartSec=80min

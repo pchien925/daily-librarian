@@ -1,0 +1,10 @@
+[Unit]
+Description=Run daily-librarian every day
+
+[Timer]
+OnCalendar=*-*-* 09:17:00 Asia/Ho_Chi_Minh
+# After downtime, run a missed job as soon as the machine is back.
+Persistent=true
+
+[Install]
+WantedBy=timers.target
