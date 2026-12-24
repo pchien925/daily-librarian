@@ -8,6 +8,7 @@ from markdownify import MarkdownConverter
 from scraper import BASE_URL
 
 HEADING = re.compile(r"^h[1-6]$")
+RELATED = re.compile(r"related articles?:?", re.I)
 FENCE = re.compile(r"^[> \t]*(?:(?:[-*+]|\d+\.)[ \t]+)?```")
 PROMO = re.compile(
     r"OptiSigns is (?:the|a) leader in \[digital signage software\s*\]\([^)]*\)\s*\.[ \t]*"
@@ -33,6 +34,7 @@ def file_name(article):
 def to_markdown(article):
     html = re.sub(r"&nbsp;|&#160;|\xa0", " ", article["body"] or "")
     soup = BeautifulSoup(html, "lxml")
+    _remove_related(soup)
     _fix_code_blocks(soup)
     _fix_embeds(soup)
     _fix_callouts(soup)
@@ -43,6 +45,30 @@ def to_markdown(article):
     body = Converter(heading_style="ATX", table_infer_header=True).convert_soup(soup)
     body = _tidy(PROMO.sub("", body))
     return f"# {article['title'].strip()}\n\nArticle URL: {article['html_url']}\n\n{body}\n"
+
+
+def _remove_related(soup):
+    """Drop the "Related Articles" link list: it is navigation, not content.
+
+    Only the divider, heading and list go, because real content can follow them.
+    """
+    for heading in soup.find_all(HEADING):
+        if not RELATED.fullmatch(heading.get_text(" ", strip=True)):
+            continue
+        section = [heading]
+        for sibling in heading.find_next_siblings(limit=2):  # maybe one line of intro
+            section.append(sibling)
+            if sibling.name != "p":
+                break
+        if section[-1].name != "ul" or not section[-1].find("a"):
+            continue
+        before = heading.find_previous_sibling()
+        if before and before.name == "p" and not before.get_text(strip=True):
+            before = before.find_previous_sibling()
+        if before and before.name == "hr":
+            section.append(before)
+        for el in section:
+            el.decompose()
 
 
 def _fix_code_blocks(soup):
