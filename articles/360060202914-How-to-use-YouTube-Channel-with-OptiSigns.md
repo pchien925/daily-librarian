@@ -44,14 +44,6 @@ Here is how to obtain it.
 
 ![](https://support.optisigns.com/hc/article_attachments/22433440153747)
 
----
-
-## Related Articles
-
-* [How to use YouTube Live Schedule with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360060284174?ref=related)
-* [How to Use YouTube with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360051014713?ref=related)
-* [How to Use the YouTube Playlist App with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360059386254?ref=related)
-
 ## **That's all! Congratulation!**
 
 You have added a YouTube Channel video.

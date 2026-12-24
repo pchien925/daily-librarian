@@ -34,14 +34,6 @@ Click **Save**.
 
 ---
 
-## Related Articles
-
-* [How to use YouTube Channel with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360060202914?ref=related)
-* [How to Use YouTube with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360051014713?ref=related)
-* [How to Use the YouTube Dashboard App](https://support.optisigns.com/hc/en-us/articles/48626115821459?ref=related)
-
----
-
 ### That's all! Congratulations!
 
 You have added a YouTube playlist video.
