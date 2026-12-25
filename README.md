@@ -30,7 +30,7 @@ pytest                   # needs no key and no internet
 
 ## Assistant
 
-The AI Studio chat playground has no option to select a File Search store, so the assistant is a small app made in AI Studio **Build mode**. It only reads the store uploaded by `main.py`, with the system prompt from `prompt.txt`.
+The AI Studio chat playground has no option to select a File Search store, so the assistant is a small app made in AI Studio **Build mode**. It only reads the store uploaded by `main.py`, with the system prompt from `prompt.txt`. It uses `gemini-3.5-flash-lite` with `thinking_level=high` on the `docs-kb` store.
 
 <img src="screenshots/youtube.png" width="600" alt="The assistant in AI Studio answering &quot;How do I add a YouTube video?&quot; with an Article URL">
 
