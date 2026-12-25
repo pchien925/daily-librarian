@@ -28,6 +28,12 @@ pytest                   # needs no key and no internet
 - **Chunking** (`store.py`): 400 words with a 40-word overlap, long enough to keep most how-to steps together. The article URL is repeated under each heading of the uploaded text, so nearly every chunk can be cited. Gemini does not return chunk counts, so the logged number is an estimate: 399 files, about 1,109 chunks.
 - **Delta** (`main.py`): each document stores its article ID and a SHA-256 of its text in Gemini, so the job needs no local state. Same hash: skipped. New hash: the new version is uploaded first, then the old one is deleted.
 
+## Assistant
+
+The AI Studio chat playground has no option to select a File Search store, so the assistant is a small app made in AI Studio **Build mode**. It only reads the store uploaded by `main.py`, with the system prompt from `prompt.txt`.
+
+![OptiBot in AI Studio answering "How do I add a YouTube video?" with an Article URL](screenshot.png)
+
 ## Daily job logs
 
 A systemd timer on an Azure VM runs the Docker image at 09:17 (UTC+7) and pushes the logs to the `job-logs` branch:
