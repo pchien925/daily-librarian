@@ -398,4 +398,4 @@ Scraped 399 articles
 [397/399] skipped 57946980891027 OptiSigns Meeting Viewer for Zoom (0.0s)
 [398/399] skipped 58092679349907 How to Use the 25Live App (0.0s)
 [399/399] skipped 58353855836307 How to Use Trash to Restore Deleted Content (0.0s)
-started_at=2026-12-24T17:24:12+00:00 trigger=manual status=success scraped=399 added=0 updated=0 skipped=399 failed=0 files_embedded=0 chunks_estimated=0 finished_at=2026-12-24T17:24:28+00:00
+started_at=2026-12-25T02:17:33+00:00 trigger=schedule status=success scraped=399 added=0 updated=0 skipped=399 failed=0 files_embedded=0 chunks_estimated=0 finished_at=2026-12-25T02:17:50+00:00
