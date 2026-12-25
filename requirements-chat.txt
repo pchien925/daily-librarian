@@ -1,3 +1,0 @@
-# Only for the local chat app; the Docker image does not install this.
--r requirements.txt
-streamlit==1.69.0

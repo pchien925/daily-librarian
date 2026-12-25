@@ -188,6 +188,8 @@ def _tidy(markdown):
             in_code = not in_code
         elif not in_code:
             text = line.rstrip()
+            # Bold tags split by another tag leave "****" behind, which shows as text.
+            text = re.sub(r"(?<=\w)\*{4}(?=[\w:.,])", "", text)
             if not text and (not out or not out[-1].strip()):
                 continue
             line = text + "  " if text.strip("> ") and line.endswith("  ") else text

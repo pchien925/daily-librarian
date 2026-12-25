@@ -61,7 +61,7 @@ Click **"Advanced"** to set:
 ![firefox_rThQm0OTta.png](https://support.optisigns.com/hc/article_attachments/31248390996243)
 
 * **Instruction 1:** The default message is "To present," this can be changed to whatever you like.
-* **Instruction 2****:** The default message is "present.optisigns.com," this can be changed to whatever you like.
+* **Instruction 2:** The default message is "present.optisigns.com," this can be changed to whatever you like.
 * **Instruction 3:** The default message is "and enter the code below to start presenting," this can be changed to whatever you like.
 * **Scrolling strip:** By default is "To present, go to present.optisigns.com and enter", this can be changed to whatever you like.
 

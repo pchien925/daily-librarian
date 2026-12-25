@@ -60,6 +60,14 @@ def test_one_h1_and_one_article_url():
     ]
 
 
+def test_split_bold_leaves_no_stray_asterisks_outside_code():
+    markdown = convert(
+        "<p><strong>Step 2</strong><span><strong>:</strong></span> Go</p><pre>a****b</pre>"
+    )
+    assert "**Step 2:** Go" in markdown
+    assert "```\na****b\n```" in markdown
+
+
 def test_promo_sentence_is_removed():
     markdown = convert(
         '<p>OptiSigns is the leader in <a href="https://x.com">digital signage software</a>. '

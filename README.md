@@ -32,7 +32,9 @@ pytest                   # needs no key and no internet
 
 The AI Studio chat playground has no option to select a File Search store, so the assistant is a small app made in AI Studio **Build mode**. It only reads the store uploaded by `main.py`, with the system prompt from `prompt.txt`.
 
-![OptiBot in AI Studio answering "How do I add a YouTube video?" with an Article URL](screenshot.png)
+<img src="screenshots/youtube.png" width="600" alt="The assistant in AI Studio answering &quot;How do I add a YouTube video?&quot; with an Article URL">
+
+More answers: [set up, rotate and unpair a screen](screenshots/screen-setup.png) · [firewall port](screenshots/firewall-port.png)
 
 ## Daily job logs
 
